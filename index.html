@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Personalidad - Big Five</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>Test de Personalidad</h1>
+                <p class="subtitle">Descubre tu perfil psicológico único</p>
+            </div>
+        </header>
+
+        <!-- Progress Bar -->
+        <div class="progress-container" id="progressContainer">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="progress-text" id="progressText">Pregunta 1 de 10</span>
+        </div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Intro Screen -->
+            <section class="screen active" id="introScreen">
+                <div class="intro-content">
+                    <div class="intro-icon">🐱</div>
+                    <h2>¿Qué Raza de Gato Eres?</h2>
+                    <p>Descubre cuál es la raza de gato que mejor refleja tu personalidad respondiendo algunas preguntas sobre cómo eres realmente.</p>
+                    <div class="traits-intro">
+                        <div class="trait-intro-item">
+                            <span class="trait-icon">🐈</span>
+                            <span>Gato Común Europeo</span>
+                        </div>
+                        <div class="trait-intro-item">
+                            <span class="trait-icon">🤎</span>
+                            <span>Gato Siamés</span>
+                        </div>
+                        <div class="trait-intro-item">
+                            <span class="trait-icon">👑</span>
+                            <span>Gato Persa</span>
+                        </div>
+                        <div class="trait-intro-item">
+                            <span class="trait-icon">⚡</span>
+                            <span>Gato Mau Egipcio</span>
+                        </div>
+                    </div>
+                    <p class="intro-instructions">Responde honestamente todas las preguntas. Tu verdadera personalidad felina te espera.</p>
+                    <button class="btn btn-primary" onclick="startTest()">Comenzar Test</button>
+                </div>
+            </section>
+
+            <!-- Question Screen -->
+            <section class="screen" id="questionScreen">
+                <div class="question-content">
+                    <h3 id="currentSection" class="current-section"></h3>
+                    <h2 id="questionText" class="question-text"></h2>
+                    <div class="likert-scale" id="likertScale"></div>
+                </div>
+            </section>
+
+            <!-- Results Screen -->
+            <section class="screen" id="resultsScreen">
+                <div class="results-content">
+                    <h2>Tu Raza de Gato</h2>
+                    <div id="catResult" class="cat-result"></div>
+                    <div id="similarCats" class="similar-cats"></div>
+                    <button class="btn btn-primary" onclick="restartTest()">Repetir Test</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
